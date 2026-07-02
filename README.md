@@ -1,45 +1,46 @@
-# MySQL Database Operations using Node.js
+# MySQL + Node.js Playground
 
-## Description
-This project demonstrates basic MySQL database operations using Node.js and the mysql2 package.
+## What This Is
+A sleek demo showing how to connect Node.js to MySQL and run essential database tasks using `mysql2`.
 
-## Operations Performed
-- Connect to MySQL Server
-- Create Database
-- Use Database
-- Create Table
-- Insert Records
-- Select All Records
-- Select Record by ID
-- Delete Record
-- Add New Column
-- Drop Column
-- Update Record
-- Drop Primary Key (optional)
-- Drop Table
+## Built By
+Sudip Debnath
 
-## Technologies Used
+## What It Covers
+- Connect to a MySQL server
+- Create a database
+- Switch to the database
+- Build a table schema
+- Insert data rows
+- Read all records
+- Query a row by ID
+- Delete records
+- Add a new column
+- Drop a column
+- Update existing rows
+- Optionally remove a primary key
+- Drop the table
+
+## Tech Stack
 - Node.js
 - MySQL
-- mysql2 package
+- `mysql2`
 
-## How to Run
+## Run It
 
-1. Install Node.js.
-2. Install mysql2 package:
+1. Ensure Node.js is installed.
+2. Install dependencies:
 
-```
+```bash
 npm install mysql2
 ```
 
-3. Start MySQL Server.
+3. Start your MySQL server.
+4. Launch the script:
 
-4. Run the program:
-
-```
+```bash
 node mysql_operations.js
 ```
 
-## Author
-
-Ashwini
+## Vibe
+Build, experiment, and learn the fundamentals of SQL operations from Node. This repo is all about rapid database prototyping with clean, modern code.
